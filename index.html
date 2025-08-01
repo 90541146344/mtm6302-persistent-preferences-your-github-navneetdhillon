@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persistent Preferences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>My Dynamic List</h1>
+
+    <section id="preferences">
+      <h2>Preferences</h2>
+
+      <label for="theme-select">Theme:</label>
+      <select id="theme-select">
+        <option value="light">Light</option>
+        <option value="Purple">Purple</option>
+        <option value="blue">Blue</option>
+      </select>
+
+      <label for="list-style-select">List Style:</label>
+      <select id="list-style-select">
+        <option value="disc">Disc</option>
+        <option value="square">Square</option>
+        <option value="decimal">Decimal</option>
+      </select>
+    </section>
+
+    <section id="list-section">
+      <ul id="dynamic-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

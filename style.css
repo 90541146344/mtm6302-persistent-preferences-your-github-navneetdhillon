@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+#preferences {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+#preferences label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+  font-weight: bold;
+}
+
+#preferences select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#list-section {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+#dynamic-list {
+  padding-left: 1.5rem;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+ul.disc {
+  list-style-type: disc;
+}
+
+ul.square {
+  list-style-type: square;
+}
+
+ul.decimal {
+  list-style-type: decimal;
+}
+
+.theme-light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.theme-Purple {
+  background-color: #3c1e4f;
+  color: #f0f0f0;
+}
+
+.theme-blue {
+  background-color: #e0f3ff;
+  color: #003b6f;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #preferences {
+    padding: 0.75rem;
+  }
+
+  #preferences select {
+    font-size: 1rem;
+  }
+
+  #dynamic-list {
+    font-size: 0.95rem;
+  }
+}
